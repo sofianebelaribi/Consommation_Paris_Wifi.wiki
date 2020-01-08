@@ -4,6 +4,7 @@ Groupe auteur de la relecture : 2
 Groupe sur lequel porte la relecture : 3  
 ## Problème
 _Reformuler le problème tel que vous l'avez compris (2/3 phrases maximum)._  
+
 Ce projet a pour but de d’observer la consommation énergétique des foyers français afin de
 proposer des solutions pour réduire leur empreinte carbonne. La consommation énergétique
 concerne principalement la consommation électrique.  
