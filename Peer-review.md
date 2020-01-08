@@ -1,7 +1,7 @@
 # Peer-review projet Dataviz Lyon1 M2 2019-2020
 Date : 17/12/2019  
-Groupe auteur de la relecture : 2
-Groupe sur lequel porte la relecture : 3
+Groupe auteur de la relecture : 2  
+Groupe sur lequel porte la relecture : 3  
 ## Problème
 _Reformuler le problème tel que vous l'avez compris (2/3 phrases maximum)._
 Ce projet a pour but de d’observer la consommation énergétique des foyers français afin de
