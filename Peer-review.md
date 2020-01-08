@@ -8,6 +8,7 @@ _Reformuler le problème tel que vous l'avez compris (2/3 phrases maximum)._
 Ce projet a pour but de d’observer la consommation énergétique des foyers français afin de
 proposer des solutions pour réduire leur empreinte carbonne. La consommation énergétique
 concerne principalement la consommation électrique.  
+
 _Clarifier si le problème vous semble valide. Si oui proposer une direction en particulier qui_
 _vous semble intéressante à creuser, si non proposer une alternative réaliste (même données_
 _/ même contexte global)._  
@@ -20,8 +21,11 @@ types de consommation comme celle des types de chauffages dans les foyers franç
 ## État de l'art
 _Proposer deux références (projet, site, article scientifique) complétant celles citées, soyez_
 _précis et expliquer pourquoi elle vous semble intéressante pour le groupe_  
+
 [https://www.quelleenergie.fr/magazine/nouvelles-energie/quels-types-de-chauffage-energie-2017/](https://www.quelleenergie.fr/magazine/nouvelles-energie/quels-types-de-chauffage-energie-2017/)  
+
 Ce site web propose une répartition des différents types de chauffages en France.  
+
 [https://www.quelleenergie.fr/facture-chauffage](https://www.quelleenergie.fr/facture-chauffage)
 Sur ce site, nous retrouverons des comparatifs entre les montants des factures de
 chauffages en fonction des différents types.  
