@@ -26,8 +26,7 @@ notre. Concernant les méthodes de visualisation nous pensons utiliser une carte
 comme celle-ci :
 [https://www.data.gouv.fr/fr/reuses/carte-interactive-des-hotspots-wifi-cigale/](https://www.data.gouv.fr/fr/reuses/carte-interactive-des-hotspots-wifi-cigale/)
 # Organisation
-## Quels moyens de communications avez-vous mis en place (email, tracking github,
-## slack...) ?
+## Quels moyens de communications avez-vous mis en place (email, tracking github, slack...) ?
 Nous avons mis en place une conversation Messenger dédiée entièrement au projet. Nous
 nous servirons également des issues Github afin de suivre l’évolution des features sur les
 différentes branches.
