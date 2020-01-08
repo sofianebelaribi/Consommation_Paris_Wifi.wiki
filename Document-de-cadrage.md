@@ -11,9 +11,9 @@ sur la répartition géographique de ces points d’accès. En effet, nous souha
 # Cible de la visualisation
 Notre cible principale est la ville de Paris au sens large. Voici les tâches que nous souhaitons
 effectuer lors de ce projet :
-* - Optimiser la répartition des points hotspots
-* - Connaitre les créneaux horaires les plus utiles
-* - Identifier les endroits les plus utilisés et essayer d’expliquer pourquoi
+*  Optimiser la répartition des points hotspots
+*  Connaitre les créneaux horaires les plus utiles
+*  Identifier les endroits les plus utilisés et essayer d’expliquer pourquoi
 Ces trois points nous semblent importants car ils permettent d’optimiser des processus et
 de répondre à notre problématique.
 # Sources de données choisies
@@ -23,7 +23,8 @@ officielle et fiable. De plus elle nous permet d’accéder à une masse importa
 # Travaux important liés au projet
 Après de nombreuses recherches, nous avons du mal à trouver des projets similaires au
 notre. Concernant les méthodes de visualisation nous pensons utiliser une carte interactive
-comme celle-ci :
+comme celle-ci :  
+
 [https://www.data.gouv.fr/fr/reuses/carte-interactive-des-hotspots-wifi-cigale/](https://www.data.gouv.fr/fr/reuses/carte-interactive-des-hotspots-wifi-cigale/)
 # Organisation
 ## Quels moyens de communications avez-vous mis en place (email, tracking github, slack...) ?
