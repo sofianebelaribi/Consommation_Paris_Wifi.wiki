@@ -26,7 +26,8 @@ _précis et expliquer pourquoi elle vous semble intéressante pour le groupe_
 
 Ce site web propose une répartition des différents types de chauffages en France.  
 
-[https://www.quelleenergie.fr/facture-chauffage](https://www.quelleenergie.fr/facture-chauffage)
+[https://www.quelleenergie.fr/facture-chauffage](https://www.quelleenergie.fr/facture-chauffage)  
+
 Sur ce site, nous retrouverons des comparatifs entre les montants des factures de
 chauffages en fonction des différents types.  
 
@@ -34,12 +35,16 @@ chauffages en fonction des différents types.
 _Expliquer ce que vous aimez (3 phrases)._
 *  Les détails des jeux de données sont intéressants
 *  La visualisation map (link 3) avec les différents filtres
-*  La visualisation du link 2 est aussi intéressante
-_Expliquer ce que vous auriez fait différemment (3 suggestions)._
+*  La visualisation du link 2 est aussi intéressante  
+
+_Expliquer ce que vous auriez fait différemment (3 suggestions)._  
+
 *  Tenter de récolter des données plus récentes (même si nous avons conscience de la difficulté de trouver des bons jeux de données)
 *  Corréler ces données aux données mondiales ou au moins européennes.
-*  Proposer d’autres graphes en plus de ceux des liens comme par exemple des diagrammes circulaires, diagrammes radars, datagrammes…
-_Expliquer ce que vous aimeriez voir (3 suggestions)._
+*  Proposer d’autres graphes en plus de ceux des liens comme par exemple des diagrammes circulaires, diagrammes radars, datagrammes…  
+
+_Expliquer ce que vous aimeriez voir (3 suggestions)._  
+
 * La répartition de la production de l’énergie électrique en France pour la comparer avec celle du chauffage.
 * La comparaison avec d’autres types de consommations que de l’électrique.
 * Le côté économique devrait aussi rentrer en ligne pour les propositions de solutions alternatives. Cela permettrait de rester dans un environnement réel et non pas uniquement théorique.
