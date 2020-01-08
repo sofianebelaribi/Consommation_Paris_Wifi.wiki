@@ -5,7 +5,8 @@ internet peu importe l’endroit où on se trouve. L’utilisation d’hotspots 
 incontournable pour une ville d’offrir un accès internet gratuit à ses habitants. La métropole
 parisienne est évidemment positionnée sur ce dispositif. Notre questionnement se porte
 sur la répartition géographique de ces points d’accès. En effet, nous souhaitons répondre
-à la question suivante :
+à la question suivante :  
+
 **Comment permettre à la municipalité de mieux répartir ses points hostspot en fonction de**
 **la consommation de données et la densité des habitants ?**
 # Cible de la visualisation
