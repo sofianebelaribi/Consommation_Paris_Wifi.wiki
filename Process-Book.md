@@ -1,5 +1,5 @@
 L’objectif de ce document est de présenter l’avancement du travail effectué dans le cadre du
-projet de Data Visualization réalisé pendant l’année scolaire 2016-2017  
+projet de Data Visualization réalisé pendant l’année scolaire 2019-2020
 
 # 14/11
 
