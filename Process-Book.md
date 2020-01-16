@@ -10,7 +10,7 @@ Nous avons ensuite créer un repot git dans la semaine.
 # 22/11  
 
 Proposition de projet:  
-Durant cette séance, nous avons effectué un brainstorming autour de l'utilisation de nos données et comment nous allions les interpréter. Ainsi, nous avons commencé par établir une problématique avant de réfléchir à des visualisations pour y répondre. (voir le document de design à la racine du repot) Nous avons continué ce travail tout au long de la semaine qui suivait
+Durant cette séance, nous avons effectué un brainstorming autour de l'utilisation de nos données et comment nous allions les interpréter. Ainsi, nous avons commencé par établir une problématique avant de réfléchir à des visualisations pour y répondre : [Document d'esquisses](https://github.com/sofianebelaribi/Consommation_Paris_Wifi/blob/master/Esquisses.pdf)  Nous avons continué ce travail tout au long de la semaine qui suivait
 
 # 21/12  
 
